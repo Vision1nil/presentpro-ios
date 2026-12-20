@@ -1,0 +1,632 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EE560C1D2F178AF400287C3E /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 3762630C5CC24DD4A7B121C1 /* Supabase */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EECAF8B32F0611C30042233E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EECAF89B2F0611C20042233E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EECAF8A22F0611C20042233E;
+			remoteInfo = PresentPro;
+		};
+		EECAF8BD2F0611C30042233E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EECAF89B2F0611C20042233E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EECAF8A22F0611C20042233E;
+			remoteInfo = PresentPro;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6050E2D06041408D9F6FAC8B /* PresentPro/Config/PresentPro.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = PresentPro/Config/PresentPro.xcconfig; sourceTree = "<group>"; };
+		EECAF8A32F0611C20042233E /* PresentPro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PresentPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EECAF8B22F0611C30042233E /* PresentProTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PresentProTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EECAF8BC2F0611C30042233E /* PresentProUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PresentProUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		EE7B1C2B2F18A00000ABCD12 /* Exceptions for "PresentPro" folder in "PresentPro" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"PresentPro-Info.plist",
+			);
+			target = EECAF8A22F0611C20042233E /* PresentPro */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EECAF8A52F0611C20042233E /* PresentPro */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				EE7B1C2B2F18A00000ABCD12 /* Exceptions for "PresentPro" folder in "PresentPro" target */,
+			);
+			path = PresentPro;
+			sourceTree = "<group>";
+		};
+		EECAF8B52F0611C30042233E /* PresentProTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PresentProTests;
+			sourceTree = "<group>";
+		};
+		EECAF8BF2F0611C30042233E /* PresentProUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PresentProUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EECAF8A02F0611C20042233E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE560C1D2F178AF400287C3E /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EECAF8AF2F0611C30042233E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EECAF8B92F0611C30042233E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EE560C1E2F178AF400287C3E /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				6050E2D06041408D9F6FAC8B /* PresentPro/Config/PresentPro.xcconfig */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		EECAF89A2F0611C20042233E = {
+			isa = PBXGroup;
+			children = (
+				EECAF8A52F0611C20042233E /* PresentPro */,
+				EECAF8B52F0611C30042233E /* PresentProTests */,
+				EECAF8BF2F0611C30042233E /* PresentProUITests */,
+				EECAF8A42F0611C20042233E /* Products */,
+				EE560C1E2F178AF400287C3E /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		EECAF8A42F0611C20042233E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EECAF8A32F0611C20042233E /* PresentPro.app */,
+				EECAF8B22F0611C30042233E /* PresentProTests.xctest */,
+				EECAF8BC2F0611C30042233E /* PresentProUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EECAF8A22F0611C20042233E /* PresentPro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EECAF8C62F0611C30042233E /* Build configuration list for PBXNativeTarget "PresentPro" */;
+			buildPhases = (
+				EECAF89F2F0611C20042233E /* Sources */,
+				EECAF8A02F0611C20042233E /* Frameworks */,
+				EECAF8A12F0611C20042233E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EECAF8A52F0611C20042233E /* PresentPro */,
+			);
+			name = PresentPro;
+			packageProductDependencies = (
+				3762630C5CC24DD4A7B121C1 /* Supabase */,
+			);
+			productName = PresentPro;
+			productReference = EECAF8A32F0611C20042233E /* PresentPro.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EECAF8B12F0611C30042233E /* PresentProTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EECAF8C92F0611C30042233E /* Build configuration list for PBXNativeTarget "PresentProTests" */;
+			buildPhases = (
+				EECAF8AE2F0611C30042233E /* Sources */,
+				EECAF8AF2F0611C30042233E /* Frameworks */,
+				EECAF8B02F0611C30042233E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EECAF8B42F0611C30042233E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EECAF8B52F0611C30042233E /* PresentProTests */,
+			);
+			name = PresentProTests;
+			packageProductDependencies = (
+			);
+			productName = PresentProTests;
+			productReference = EECAF8B22F0611C30042233E /* PresentProTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EECAF8BB2F0611C30042233E /* PresentProUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EECAF8CC2F0611C30042233E /* Build configuration list for PBXNativeTarget "PresentProUITests" */;
+			buildPhases = (
+				EECAF8B82F0611C30042233E /* Sources */,
+				EECAF8B92F0611C30042233E /* Frameworks */,
+				EECAF8BA2F0611C30042233E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EECAF8BE2F0611C30042233E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EECAF8BF2F0611C30042233E /* PresentProUITests */,
+			);
+			name = PresentProUITests;
+			packageProductDependencies = (
+			);
+			productName = PresentProUITests;
+			productReference = EECAF8BC2F0611C30042233E /* PresentProUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EECAF89B2F0611C20042233E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					EECAF8A22F0611C20042233E = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					EECAF8B12F0611C30042233E = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = EECAF8A22F0611C20042233E;
+					};
+					EECAF8BB2F0611C30042233E = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = EECAF8A22F0611C20042233E;
+					};
+				};
+			};
+			buildConfigurationList = EECAF89E2F0611C20042233E /* Build configuration list for PBXProject "PresentPro" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EECAF89A2F0611C20042233E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DB9E26A2C656449782B9A6E4 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EECAF8A42F0611C20042233E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EECAF8A22F0611C20042233E /* PresentPro */,
+				EECAF8B12F0611C30042233E /* PresentProTests */,
+				EECAF8BB2F0611C30042233E /* PresentProUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EECAF8A12F0611C20042233E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EECAF8B02F0611C30042233E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EECAF8BA2F0611C30042233E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EECAF89F2F0611C20042233E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EECAF8AE2F0611C30042233E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EECAF8B82F0611C30042233E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EECAF8B42F0611C30042233E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EECAF8A22F0611C20042233E /* PresentPro */;
+			targetProxy = EECAF8B32F0611C30042233E /* PBXContainerItemProxy */;
+		};
+		EECAF8BE2F0611C30042233E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EECAF8A22F0611C20042233E /* PresentPro */;
+			targetProxy = EECAF8BD2F0611C30042233E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EECAF8C42F0611C30042233E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EECAF8C52F0611C30042233E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EECAF8C72F0611C30042233E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6050E2D06041408D9F6FAC8B /* PresentPro/Config/PresentPro.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PresentPro/PresentPro.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "PresentPro/PresentPro-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "PresentPro needs camera access to analyze your presentation body language and gestures.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "PresentPro needs microphone access to analyze your speech patterns and detect filler words.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "PresentPro uses speech recognition to transcribe your practice sessions and provide feedback.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PresentPro;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EECAF8C82F0611C30042233E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6050E2D06041408D9F6FAC8B /* PresentPro/Config/PresentPro.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PresentPro/PresentPro.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "PresentPro/PresentPro-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "PresentPro needs camera access to analyze your presentation body language and gestures.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "PresentPro needs microphone access to analyze your speech patterns and detect filler words.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "PresentPro uses speech recognition to transcribe your practice sessions and provide feedback.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PresentPro;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EECAF8CA2F0611C30042233E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PresentProTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PresentPro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PresentPro";
+			};
+			name = Debug;
+		};
+		EECAF8CB2F0611C30042233E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PresentProTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PresentPro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PresentPro";
+			};
+			name = Release;
+		};
+		EECAF8CD2F0611C30042233E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PresentProUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PresentPro;
+			};
+			name = Debug;
+		};
+		EECAF8CE2F0611C30042233E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PresentProUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PresentPro;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EECAF89E2F0611C20042233E /* Build configuration list for PBXProject "PresentPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EECAF8C42F0611C30042233E /* Debug */,
+				EECAF8C52F0611C30042233E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EECAF8C62F0611C30042233E /* Build configuration list for PBXNativeTarget "PresentPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EECAF8C72F0611C30042233E /* Debug */,
+				EECAF8C82F0611C30042233E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EECAF8C92F0611C30042233E /* Build configuration list for PBXNativeTarget "PresentProTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EECAF8CA2F0611C30042233E /* Debug */,
+				EECAF8CB2F0611C30042233E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EECAF8CC2F0611C30042233E /* Build configuration list for PBXNativeTarget "PresentProUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EECAF8CD2F0611C30042233E /* Debug */,
+				EECAF8CE2F0611C30042233E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		DB9E26A2C656449782B9A6E4 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase-community/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.40.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3762630C5CC24DD4A7B121C1 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DB9E26A2C656449782B9A6E4 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = EECAF89B2F0611C20042233E /* Project object */;
+}

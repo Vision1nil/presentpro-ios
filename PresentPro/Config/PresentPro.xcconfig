@@ -1,0 +1,7 @@
+// Shared build configuration (committed).
+// Local secrets live in `Secrets.xcconfig` (ignored by git).
+
+// `.xcconfig` treats `//` as a comment, so define a slash token for building URLs.
+PP_SLASH = /
+
+#include? "Secrets.xcconfig"
